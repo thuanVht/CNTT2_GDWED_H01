@@ -1,11 +1,11 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Họ tên:** Võ Hoàng Thuận
+- **Lớp:** Cntt02
+- **Link repository:** 
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** claude
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://claude.ai/share/1b33cded-5765-41d7-96d0-88701bf586d6
 
 ## 4.7. Responsive mobile-first
 
@@ -17,11 +17,12 @@
 
 ## 4.8. Phản biện CSS do AI viết (file ai_goi_y.css)
 
-| Lỗi | Dòng mã gây lỗi | Hậu quả (ở bề rộng nào, thấy gì) | Cách sửa |
+| Lỗi | Dòng mã gây lỗi | Hậu quả | Cách sửa |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 1 | `height: 300px;` trong quy tắc `img` | Mọi bề rộng, ảnh bị méo | `height: auto;` |
+| 2 | `flex-direction: row;` (mobile) và `flex-direction: column;` (`@media` 768) | Dưới 768px header bị chật, từ 768px lại xếp dọc | Mobile dùng `column`, từ 768px dùng `row` |
+| 3 | `@media (min-width: 768)` | Từ 768px đến 1023px, thẻ vẫn 1 cột | `@media (min-width: 768px)` |
+
 
 ## 4.9. Kiểm chứng bằng DevTools
 
