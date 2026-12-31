@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width , initial-sccale=1.0">
+  <title>Đặt lịch chụp – Khoảnh Khắc Studio</title>
+      <link rel="stylesheet" href="css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Khoảnh Khắc Studio</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#bo-anh">Bộ ảnh</a></li>
+          <li><a href="index.html#goi-chup">Gói chụp</a></li>
+          <li><a href="dat-lich.html">Đặt lịch</a></li>
+        </ul>
+      </nav>
+      <div class="social">
+        <a href="https://www.facebook.com/khoanhkhac.demo" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/khoanhkhac.demo">Instagram</a>
+        <a href="https://www.tiktok.com/@khoanhkhac.demo">TikTok</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt lịch chụp</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form class="booking-form" method="post" action="xac-nhan.html">
+      <p>
+        <label for="ho-ten">Tên cô dâu, chú rể</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="dien-thoai">Số điện thoại</label>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+         <input type="tel" id="dien-thoai" name="dien_thoai" required pattern="0[0-9]{9}">
+      </p>
+      <p>
+        <label for="ngay-chup">Ngày chụp</label>
+        <input type="date" id="ngay-chup" name="ngay_chup" required>
+      </p>
+      <p>
+        <label for="goi">Gói chụp</label>
+        <select id="goi" name="goi" required>
+          <option value="">-- Chọn --</option>
+          <option value="co-ban">Cơ bản</option>
+          <option value="ngoai-canh">Ngoại cảnh</option>
+          <option value="tron-ngay">Trọn Ngày</option>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+        </select>
+      </p>
+      <p>
+        <label for="so-nguoi">Số người đi kèm</label>
+        <input type="number" id="so-nguoi" name="so_nguoi" min="0" max="10" value="2">
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô so_nguoi -->
+      </p>
+      <p>
+        Địa điểm:
+        <input type="radio" id="dia-diem-studio" name="dia_diem" value="studio" checked> <label for="dia-diem-studio">Studio</label>
+        <input type="radio" id="dia-diem-studio" name="dia_diem" value="ngoai-canh" checked> <label for="ngoai-canh">Ngoại Cảnh</label>
+        <input type="radio" id="dia-diem-studio" name="dia_diem" value="ca-hai" checked> <label for="ca-hai">Cả hai</label>
+        <!-- HOAN_THIEN (Mục 4.3): radio Ngoại cảnh, Cả hai -->
+
+      </p>
+      <p>
+        Thêm:
+        <input type="checkbox" id="them-album" name="them" value="album"> <label for="them-album">Album in</label>
+        <input type="checkbox" id="them-video" name="them" value="video"> <label for="them-video">Video ngắn</label>
+      </p>
+      <p>
+        <label for="ghi-chu">Ghi chú</label>
+        <textarea id="ghi-chu" name="ghi_chu" rows="4" maxlength="250"></textarea>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="250" cho textarea -->
+      </p>
+      <p>
+        <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+         <button type="submit">Đặt lịch</button>
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>Khoảnh Khắc Studio</h3>
+          <p>Khoảnh Khắc Studio – 15 Lý Quốc Sư, Hà Nội</p>
+          <p>Theo dõi chúng tôi trên mạng xã hội ở đầu trang.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Bản tin</h3>
+          <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+          <form class="newsletter" method="post" action="dang-ky-tin.html">
+            <label for="email-tin">Nhận ưu đãi qua email</label>
+            <input type="email" id="email-tin" name="email " placeholder="email@vidu.com">
+            <button type="submit">Đăng ký</button>
+          </form>
+        </div>
+    </div>
+  </footer>
+</body>
+</html>

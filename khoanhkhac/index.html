@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-sccale=1.0">
+  <title>Khoảng Khắc Studio - Ảnh cưới</title>
+    <link rel="stylesheet" href="css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+   "
+</head>
+<body>
+  <header class="site-header"> <!-- doi thanh header -->
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Khoảnh Khắc Studio</a>
+      <nav class="main-nav"> <!-- doi thanh nav -->
+        <ul>
+          <li><a href="index.html#bo-anh">Bộ ảnh</a></li>
+          <li><a href="index.html#goi-chup">Gói chụp</a></li>
+          <li><a href="dat-lich.html">Đặt lịch</a></li>
+        </ul>
+      </nav>
+      <div class="social">
+        <a href="https://www.facebook.com/khoanhkhac.demo" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/khoanhkhac.demo">Instagram</a>
+        <a href="https://www.tiktok.com/@khoanhkhac.demo">TikTok</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container"> <!-- doi thanh main -->
+    <h1>Lưu giữ ngày hạnh phúc</h1>
+
+    <section id="bo-anh">
+      <h2 class="section-title">Bộ ảnh nổi bật</h2>
+      <div class="card-list">
+        <article class="card featured">
+          <img src="images/bo-anh-1.jpg" alt="Bộ ảnh Hoàng Hôn Đà Lạt" width="600" height="400">
+          <div class="caption"><h3>Hoàng hôn Đà Lạt</h3></div>
+        </article>
+        <article class="card">
+          <img src="images/bo-anh-2.jpg" alt="Bộ ảnh Phố cổ Hội An" width="600" height="400">
+          <div class="caption"><h3>Phố cổ Hội An</h3></div>
+        </article>
+        <article class="card">
+          <img src="images/bo-anh-3.jpg" alt="Bộ ảnh biển quy Nhơn" width="600" height="400">
+          <div class="caption"><h3>Biển Quy Nhơn</h3></div>
+        </article>
+        <article class="card">
+          <img src="images/bo-anh-4.jpg" alt="Bộ Ảnh Đồi chè Mộc Châu" width="600" height="400">
+          <div class="caption"><h3>Đồi chè Mộc Châu</h3></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="goi-chup">
+      <!-- HOAN_THIEN (Mục 4.1, 4.2): tiêu đề "Gói chụp" và bảng -->
+       <h2 class="section-title">Gói Chụp</h2>
+       <table>
+        <caption>Giá các gói Chụp </caption>
+        <thead>
+       <tr>
+        <th rowspan="2" scope="col">Gói chụp</th>
+        <th rowspan="2" scope="col">Số ảnh</th>
+        <th colspan="2" scope="col">Giá (đồng)</th>
+       </tr>
+        <th scope="rol">Ngày Thường</th>
+        <th scope="rol">Cuối Tuần</th>
+
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cơ bản</td>
+            <td>30</td>
+            <td>5.000.000</td>
+            <td>6.000.000</td>
+          </tr>
+          <tr>
+            <td>Ngoại Cảnh</td>
+            <td>50</td>
+            <td>8.000.000</td>
+            <td>9.500.000</td>
+          </tr>
+          <tr>
+            <td>Phóng Sự Cưới</td>
+            <td>100</td>
+            <td>12.000.000</td>
+            <td>14.000.000</td>
+          </tr>
+          <tr>
+          <td>Trọn ngày</td>
+          <td>150</td>
+          <td>18.000.000</td>
+          <td>20.000.000</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <td colspan="4">Tặng album ảnh cho gói từ Ngoại cảnh trở lên</td>
+        </tfoot>
+        </table>
+
+    </section>
+  </main>
+
+  <footer class="site-footer"> <!-- doi thanh footer -->
+    <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>Khoảnh Khắc Studio</h3>
+          <p>Khoảnh Khắc Studio – 15 Lý Quốc Sư, Hà Nội</p>
+          <p>Theo dõi chúng tôi trên mạng xã hội ở đầu trang.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Bản tin</h3>
+          <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+          <form class="newsletter">
+            <label for="">Nhận ưu đãi qua email</label>
+            <input type="email" id="email-tin" placeholder="email@vidu.com">
+            <button type="submit">Đăng ký</button>
+          </form>
+        </div>
+    </div>
+  </footer>
+</body>
+</html>
